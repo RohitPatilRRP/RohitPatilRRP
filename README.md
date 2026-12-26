@@ -6,6 +6,8 @@
 
 Building scalable enterprise platforms, infrastructure automation and practical digital products.
 
+[![Portfolio](https://img.shields.io/badge/Portfolio-Explore-087C70?style=for-the-badge&logo=githubpages&logoColor=white)](https://rohitpatilrrp.github.io/RohitPatilRRP/)
+
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/rohit-patil-0bb950147/) [![Email](https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:rohit.patil.rrp16@gmail.com)
 
 Mumbai, India
