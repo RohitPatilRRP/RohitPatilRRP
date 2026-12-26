@@ -2,13 +2,13 @@
 
 # Rohit Patil
 
-### Software Engineering Lead · Enterprise Platform Architecture · Applied AI
+### Software Engineering Manager · Technology Leadership · Enterprise Architecture · Platform Engineering · Applied AI
 
-Building scalable enterprise platforms, infrastructure automation and practical digital products.
+Engineering manager combining hands-on architectural expertise with technical leadership, cross-functional delivery and enterprise platform modernization. Focused on secure, maintainable systems and measurable operational outcomes.
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-Explore-087C70?style=for-the-badge&logo=githubpages&logoColor=white)](https://rohitpatilrrp.github.io/RohitPatilRRP/)
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/rohit-patil-0bb950147/) [![Email](https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:rohit.patil.rrp16@gmail.com)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/rohitpatilrrp/) [![Email](https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:rohit.patil.rrp16@gmail.com)
 
 Mumbai, India
 
@@ -25,6 +25,23 @@ Mumbai, India
 - Delivered multiple enterprise software modules, owning technical direction, architecture, mentoring and end-to-end engineering execution.
 
 *Scale and outcomes reflect self-reported professional experience.*
+
+## Career progression
+
+| Career stage | Responsibilities |
+|---|---|
+| Software Development Engineer | Backend development, APIs, database integration and application delivery |
+| Senior Software Engineer | Full-stack engineering, system design, technical problem solving and reusable architecture |
+| Software Engineering Manager | Cross-functional team leadership, technical direction, delivery planning, mentoring and enterprise platform engineering |
+
+## Engineering management & strategic leadership
+
+- **People and technical leadership:** Coach engineers, guide technical decisions, coordinate ownership and review architecture and implementation.
+- **Roadmaps and delivery:** Translate stakeholder requirements into prioritized engineering work, plan dependencies and coordinate development, validation and release.
+- **Architecture governance:** Establish modular boundaries, shared components, API contracts, access control and data-quality practices.
+- **Operational excellence:** Focus on observability, incident investigation, release readiness, automation, reliability and maintainability.
+- **Cross-functional alignment:** Partner with infrastructure and operational stakeholders to turn complex workflows into business-aligned software.
+- **Applied AI strategy:** Explore secure, on-premises AI assistants, permission-aware tools and measurable evaluation before expanding automation.
 
 ## Engineering expertise
 
@@ -94,6 +111,13 @@ Private repositories remain private. Architecture descriptions summarize project
 | Architecture | Modular platforms, RBAC, data reconciliation, system design |
 | AI | Local LLMs, MCP, tool integration, AI-assisted development |
 
+## Education & professional development
+
+- **Ramrao Adik Institute of Technology** — 2015–2019
+- **LLM Engineering: Master AI, Large Language Models & Agents** — Udemy, March 2025
+- **DeepLearning.AI TensorFlow Developer** — DeepLearning.AI, June 2020
+- [Professional recommendations and credential details on LinkedIn](https://www.linkedin.com/in/rohitpatilrrp/) — former colleague feedback highlights collaboration, technical problem-solving and composure under pressure (public LinkedIn recommendation).
+
 ## Engineering principles
 
 - Build maintainable systems with clear boundaries and reusable components.
@@ -103,9 +127,15 @@ Private repositories remain private. Architecture descriptions summarize project
 
 ## Engineering notebook & technical writing
 
-- [Architecture case studies and interactive demonstrations](https://github.com/RohitPatilRRP/RohitPatilRRP/blob/main/docs/engineering.html): offline-first architecture, deterministic financial calculations, FIFO accounting and distributed inference.
-- Technical notes on secure on-premises LLM assistants, deterministic reconciliation, numerical reliability, IndexedDB, modular platforms, distributed inference and FIFO transaction engines.
-- [Printable professional summary](https://github.com/RohitPatilRRP/RohitPatilRRP/blob/main/docs/profile.html) (employer-neutral; printable from the portfolio site).
+- [Architecture case studies and interactive demonstrations](https://rohitpatilrrp.github.io/RohitPatilRRP/engineering.html): offline-first architecture, deterministic financial calculations, FIFO accounting and distributed inference.
+- [Designing secure on-premises LLM assistants](https://rohitpatilrrp.github.io/RohitPatilRRP/articles/secure-ai.html)
+- [Deterministic data reconciliation at scale](https://rohitpatilrrp.github.io/RohitPatilRRP/articles/reconciliation.html)
+- [Why financial AI should not perform numerical calculations](https://rohitpatilrrp.github.io/RohitPatilRRP/articles/financial-ai.html)
+- [Building offline-first applications with IndexedDB](https://rohitpatilrrp.github.io/RohitPatilRRP/articles/offline-first.html)
+- [Designing modular enterprise platforms](https://rohitpatilrrp.github.io/RohitPatilRRP/articles/modular-platform.html)
+- [Distributed LLM inference: the latency bottleneck](https://rohitpatilrrp.github.io/RohitPatilRRP/articles/distributed-inference.html)
+- [Building a FIFO transaction engine](https://rohitpatilrrp.github.io/RohitPatilRRP/articles/fifo-engine.html)
+- [Printable professional summary](https://rohitpatilrrp.github.io/RohitPatilRRP/profile.html) (employer-neutral; printable from the portfolio site).
 
 ## GitHub activity
 
@@ -115,6 +145,6 @@ Private repositories remain private. Architecture descriptions summarize project
 
 Interested in opportunities across software engineering leadership, software architecture, platform engineering, enterprise automation and applied AI engineering.
 
-[LinkedIn](https://www.linkedin.com/in/rohit-patil-0bb950147/) · [Email](mailto:rohit.patil.rrp16@gmail.com)
+[LinkedIn](https://www.linkedin.com/in/rohitpatilrrp/) · [Email](mailto:rohit.patil.rrp16@gmail.com)
 
 <sub>Updated December 2026.</sub>
