@@ -14,15 +14,15 @@ Mumbai, India
 
 ## Engineering impact
 
-| Engineering leadership | Infrastructure records | APIs | API latency |
+| Operational efficiency | API ecosystem | Data scale | Engineering ownership |
 | :---: | :---: | :---: | :---: |
-| **Cross-functional teams** | **10,000+** | **200+** | **~200 ms** |
+| **Days → Minutes** | **200+ APIs** | **10,000+ records** | **End-to-end** |
 
-- Reduced operational workflows from days to minutes through automation.
-- Delivered multiple enterprise software modules and operational management capabilities.
-- Led cross-functional engineering teams, owning technical direction, mentoring, architecture and end-to-end delivery of enterprise software.
+- Led architecture and delivery of enterprise platforms operating at the scale of 10,000+ infrastructure records and 200+ APIs.
+- Transformed manual operational workflows from days to minutes through automation and system integration.
+- Delivered multiple enterprise software modules, owning technical direction, architecture, mentoring and end-to-end engineering execution.
 
-*Metrics reflect self-reported professional experience, not independently audited benchmarks.*
+*Scale and outcomes reflect self-reported professional experience.*
 
 ## Engineering expertise
 
