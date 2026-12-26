@@ -16,12 +16,12 @@ Mumbai, India
 
 ## Engineering impact
 
-| Operational efficiency | API ecosystem | Data scale | Technical interviewing |
+| Platform adoption | Cross-functional reach | Operational efficiency | Technical interviewing |
 | :---: | :---: | :---: | :---: |
-| **Days → Minutes** | **200+ APIs** | **10,000+ records** | **50+ interviews** |
+| **~150 users** | **5 infrastructure verticals** | **Days → Minutes** | **50+ interviews** |
 
-- Led architecture and delivery of enterprise platforms operating at the scale of 10,000+ infrastructure records and 200+ APIs.
-- Transformed manual operational workflows from days to minutes through automation and system integration.
+- Architected enterprise platforms supporting approximately 150 employees across five infrastructure verticals, operating at the scale of 10,000+ infrastructure records and 200+ APIs.
+- Replaced fragmented spreadsheet-based processes and disconnected operational tools with centralized enterprise workflows; reduced selected manual workflows from days to minutes through automation and integration.
 - Hold end-to-end engineering ownership and final technical decision authority for two enterprise platforms, from use-case discovery and architecture to change decisions and delivery.
 - Conducted 50+ technical interviews across L1 and L2 levels; mentored junior engineers and fresh graduates.
 
@@ -39,9 +39,9 @@ Mumbai, India
 
 - **Talent assessment and engineering development:** Conduct technical interviews across L1 and L2 levels, mentor junior engineers and fresh graduates, and guide technical development through engineering feedback.
 - **Platform accountability and technical governance:** Own the architecture and engineering direction of two enterprise platforms; act as the final technical decision-maker for changes within their scope.
-- **Roadmaps and delivery:** Translate stakeholder requirements into prioritized engineering work, plan dependencies and coordinate development, validation and release.
-- **Architecture governance:** Establish modular boundaries, shared components, API contracts, access control and data-quality practices.
-- **Operational excellence:** Focus on observability, incident investigation, release readiness, automation, reliability and maintainability.
+- **Resource planning and delivery:** Allocate engineers across projects based on business priorities and available capacity; translate stakeholder requirements into prioritized work, plan dependencies and coordinate development, validation and release.
+- **Engineering governance:** Establish coding and architecture standards, release processes, modular boundaries, API contracts, access control and data-quality practices.
+- **Production accountability:** Own production issues, critical technical escalations and root cause analysis (RCA), alongside release readiness, reliability, observability and maintainability.
 - **Cross-functional alignment:** Partner with infrastructure and operational stakeholders to turn complex workflows into business-aligned software.
 - **Applied AI strategy:** Explore secure, on-premises AI assistants, permission-aware tools and measurable evaluation before expanding automation.
 
@@ -53,6 +53,7 @@ Mumbai, India
 - Architected two enterprise platforms covering infrastructure operations and data center management.
 - Gathered use cases directly from stakeholders, translated operational needs into engineering requirements and established the technical direction.
 - Own platform-level architecture, engineering decisions and change governance, balancing evolving requirements, maintainability and delivery.
+- Drive adoption across five infrastructure verticals, consolidating spreadsheet-driven and disconnected workflows into a common enterprise platform.
 
 ### Infrastructure operational assurance
 **Initiative leadership · Centralized monitoring · Audit readiness**
