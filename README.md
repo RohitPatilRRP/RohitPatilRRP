@@ -19,24 +19,24 @@ Mumbai, India
 | **9** | **10,000+** | **200+** | **~200 ms** |
 
 - Reduced operational workflows from days to minutes through automation.
-- Delivered six enterprise management catalogs alongside data-center management capabilities.
+- Delivered multiple enterprise software modules and operational management capabilities.
 - Led engineering delivery across architecture, integrations, frontend, backend and operational workflows.
 
 *Metrics reflect self-reported professional experience, not independently audited benchmarks.*
 
-## Professional engineering portfolio
+## Engineering expertise
 
-| Domain | Selected work |
+| Domain | Focus areas |
 |---|---|
-| Unified Management Dashboard | Modular catalogs, RBAC, inventory, location hierarchy, rack visualization and capacity dashboards |
-| DCIM | Floor and rack visualization, asset topology, capacity planning and operational intelligence |
-| Colocation operations | Rack power analytics, capacity monitoring and switch-port allocation |
-| Enterprise data | CMDB integration, canonical data models, deterministic reconciliation and Oracle-backed workflows |
-| Infrastructure automation | Ansible integration, discovery, OS patching, backup reporting, hardening and access compliance |
-| Applied AI / AIOps | Designing on-prem LLM assistants with database, API and MCP connectors, permission-aware access and governed read-only workflows |
-| Engineering enablement | Reusable design systems, modular architecture, requirements discovery, testing and AI-assisted development |
+| Enterprise platforms | Scalable, modular applications and secure access management |
+| Infrastructure engineering | Resource management, operational visibility and capacity optimization |
+| Data engineering | Data integration, modeling, quality and reconciliation |
+| Workflow automation | Process orchestration, operational efficiency and compliance |
+| Applied AI | Private AI systems, intelligent assistants and governed tool integration |
+| Software architecture | Maintainable system design, reusable components and integration patterns |
+| Engineering excellence | Technical leadership, testing, developer experience and delivery practices |
 
-Professional projects are described at a high level; confidential implementation details and employer-owned source code are not published. Ongoing design initiatives are not represented as completed deployments.
+Experience is presented in terms of transferable engineering capabilities rather than employer-specific projects.
 
 ## Independent products & research
 
