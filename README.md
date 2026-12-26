@@ -37,12 +37,13 @@ Mumbai, India
 
 ## Engineering management & strategic leadership
 
-- **Talent assessment and engineering development:** Conduct technical interviews across L1 and L2 levels, mentor junior engineers and fresh graduates, and guide technical development through engineering feedback.
+- **Talent assessment and performance development:** Conduct technical interviews across L1 and L2 levels, mentor junior engineers and fresh graduates, and provide individual performance and technical development feedback.
 - **Platform accountability and technical governance:** Own the architecture and engineering direction of two enterprise platforms; act as the final technical decision-maker for changes within their scope.
-- **Resource planning and delivery:** Allocate engineers across projects based on business priorities and available capacity; translate stakeholder requirements into prioritized work, plan dependencies and coordinate development, validation and release.
+- **Technology roadmaps and resource planning:** Contribute to quarterly and annual technology roadmaps, allocate engineers across projects based on business priorities and capacity, and coordinate dependencies, validation and release.
 - **Engineering governance:** Establish coding and architecture standards, release processes, modular boundaries, API contracts, access control and data-quality practices.
 - **Production accountability:** Own production issues, critical technical escalations and root cause analysis (RCA), alongside release readiness, reliability, observability and maintainability.
-- **Cross-functional alignment:** Partner with infrastructure and operational stakeholders to turn complex workflows into business-aligned software.
+- **Executive communication and stakeholder alignment:** Present engineering progress, delivery risks and technical issues directly to senior management; partner with stakeholders across infrastructure verticals to align engineering priorities with operational needs.
+- **Build-versus-buy assessment:** Evaluate commercial software alternatives and contribute to technology investment decisions; selected an internally developed approach for a data center infrastructure management platform.
 - **Applied AI strategy:** Explore secure, on-premises AI assistants, permission-aware tools and measurable evaluation before expanding automation.
 
 ## Strategic engineering initiatives
@@ -52,6 +53,7 @@ Mumbai, India
 
 - Architected two enterprise platforms covering infrastructure operations and data center management.
 - Gathered use cases directly from stakeholders, translated operational needs into engineering requirements and established the technical direction.
+- Evaluated commercial data center management solutions and chose to architect an internal alternative aligned with organizational requirements.
 - Own platform-level architecture, engineering decisions and change governance, balancing evolving requirements, maintainability and delivery.
 - Drive adoption across five infrastructure verticals, consolidating spreadsheet-driven and disconnected workflows into a common enterprise platform.
 
