@@ -40,15 +40,45 @@ My experience spans enterprise software engineering, infrastructure platforms, s
 
 ## Independent products & research
 
-| Project | Focus |
-|---|---|
-| [BandStrong](https://github.com/RohitPatilRRP/BandStrong) | Offline-first fitness PWA featuring 66 exercises, 11 muscle groups, guided workouts, progressive overload and Indian nutrition planning |
-| Digital Kisaan | Agritech product and research initiative focused on accessible digital tools for Indian farmers |
-| Kisaan Shakti / Hisab Lite | Farmer-centric workflows and agricultural financial management |
-| Personal finance tools | Private product development covering portfolio tracking, multi-folio capital gains planning and tax-aware workflows |
-| Decentralized AI | Research into distributed LLM inference and community GPU infrastructure |
+### [BandStrong](https://github.com/RohitPatilRRP/BandStrong) — Offline-first fitness platform
+**Public repository · Full-stack PWA**
 
-Private projects and research concepts are not presented as publicly released products.
+- Modular monolith with React, TypeScript, Vite, FastAPI, SQLAlchemy and PostgreSQL/SQLite.
+- Offline workout persistence with IndexedDB, Workbox service workers, and documented sync design using idempotency keys and conflict handling.
+- Deterministic progressive-overload rules, constraint-based program generation, and interactive data visualization.
+- Documented architecture decisions, API contracts, database migrations, automated tests and Docker Compose deployment.
+
+### InvestIQ — Evidence-first financial research platform
+**Private product development · Financial engineering & applied AI**
+
+- Clean/hexagonal architecture with Angular, Python, FastAPI, PostgreSQL, SQLAlchemy and background processing.
+- Deterministic decimal-based financial calculations separated from LLM-generated qualitative analysis.
+- Documented design for citation-grounded document research, formula-to-source traceability, modular industry models and independent AI review.
+- Engineering focus: numerical correctness, evidence provenance, testability and AI governance.
+
+### GainLedger / LTCG Tax Harvester — Local-first portfolio planning
+**Private product development · Financial workflow engineering**
+
+- Dependency-free JavaScript ES modules with separated domain, UI and data layers.
+- Folio-level FIFO lot accounting, redemption/reinvestment tracking, financial-year gains ledger and reversible transaction workflows.
+- Browser-local persistence, validated JSON backup/restore and CSV import/export; no broker execution or server dependency.
+- Automated domain, transaction, backup and UI smoke tests.
+
+### Digital Kisaan — Agritech product exploration
+**Product exploration · Farmer-centric software**
+
+- Exploring accessible digital workflows for Indian agriculture, including Kisaan Shakti and Hisab Lite.
+- Product focus: farm-related bookkeeping, usability, education and reducing friction in everyday agricultural workflows.
+- Researching integrations with digital agricultural infrastructure; availability and implementation maturity vary.
+
+### Decentralized AI infrastructure — Research
+**Architecture exploration · Distributed systems**
+
+- Investigating distributed LLM inference across community GPU resources.
+- Exploring latency-aware scheduling, network overhead, heterogeneous hardware and resource coordination.
+- Research-stage concept, not a claim of a deployed inference network.
+
+Private repositories remain private. Architecture descriptions summarize project documentation and design objectives; research-stage features are not represented as verified production deployments.
 
 ## Technology toolkit
 
