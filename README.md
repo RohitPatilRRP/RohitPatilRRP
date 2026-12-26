@@ -99,6 +99,12 @@ Private repositories remain private. Architecture descriptions summarize project
 - Measure outcomes, not just feature counts.
 - Keep humans in control of enterprise automation and AI.
 
+## Engineering notebook & technical writing
+
+- [Architecture case studies and interactive demonstrations](https://github.com/RohitPatilRRP/RohitPatilRRP/blob/main/docs/engineering.html): offline-first architecture, deterministic financial calculations, FIFO accounting and distributed inference.
+- Technical notes on secure on-premises LLM assistants, deterministic reconciliation, numerical reliability, IndexedDB, modular platforms, distributed inference and FIFO transaction engines.
+- [Printable professional summary](https://github.com/RohitPatilRRP/RohitPatilRRP/blob/main/docs/profile.html) (employer-neutral; printable from the portfolio site).
+
 ## GitHub activity
 
 [Explore my public repositories](https://github.com/RohitPatilRRP?tab=repositories)
