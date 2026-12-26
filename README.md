@@ -16,11 +16,11 @@ Mumbai, India
 
 | Engineering leadership | Infrastructure records | APIs | API latency |
 | :---: | :---: | :---: | :---: |
-| **Up to 9 engineers** | **10,000+** | **200+** | **~200 ms** |
+| **Cross-functional teams** | **10,000+** | **200+** | **~200 ms** |
 
 - Reduced operational workflows from days to minutes through automation.
 - Delivered multiple enterprise software modules and operational management capabilities.
-- Led cross-functional engineering teams of up to 9 engineers, driving technical direction, architecture, mentoring and end-to-end software delivery.
+- Led cross-functional engineering teams, owning technical direction, mentoring, architecture and end-to-end delivery of enterprise software.
 
 *Metrics reflect self-reported professional experience, not independently audited benchmarks.*
 
