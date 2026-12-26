@@ -26,17 +26,17 @@ Mumbai, India
 
 ## Engineering expertise
 
-| Domain | Focus areas |
+| Specialization | Technical capabilities |
 |---|---|
-| Enterprise platforms | Scalable, modular applications and secure access management |
-| Infrastructure engineering | Resource management, operational visibility and capacity optimization |
-| Data engineering | Data integration, modeling, quality and reconciliation |
-| Workflow automation | Process orchestration, operational efficiency and compliance |
-| Applied AI | Private AI systems, intelligent assistants and governed tool integration |
-| Software architecture | Maintainable system design, reusable components and integration patterns |
-| Engineering excellence | Technical leadership, testing, developer experience and delivery practices |
+| Enterprise software architecture | Modular full-stack platforms, Angular, FastAPI, REST API design, hierarchical RBAC and scalable application architecture |
+| Infrastructure & data center engineering | Infrastructure inventory, DCIM, asset topology, resource utilization, capacity planning and operational dashboards |
+| Enterprise data integration | ServiceNow / CMDB integration, Oracle, SQL, canonical data modeling, deterministic reconciliation and data quality |
+| Infrastructure automation & DevOps | Ansible, Linux, containerized deployments, workflow orchestration, compliance automation and operational observability |
+| Applied AI & AIOps | On-premises LLM architecture, MCP, API and database tool integration, permission-aware AI assistants and AI governance |
+| Frontend architecture & developer experience | Angular, TypeScript, reusable design systems, data visualization, component architecture and test-driven development |
+| Engineering leadership | System design, technical roadmaps, requirements discovery, architecture reviews, mentoring and end-to-end software delivery |
 
-Experience is presented in terms of transferable engineering capabilities rather than employer-specific projects.
+My experience spans enterprise software engineering, infrastructure platforms, systems integration and applied AI. I focus on translating complex technical requirements into secure, maintainable software with measurable operational impact.
 
 ## Independent products & research
 
@@ -75,7 +75,7 @@ Private projects and research concepts are not presented as publicly released pr
 
 ## Let's connect
 
-Interested in enterprise architecture, infrastructure platforms, engineering leadership, applied AI and meaningful independent products.
+Interested in opportunities across software engineering leadership, software architecture, platform engineering, enterprise automation and applied AI engineering.
 
 [LinkedIn](https://www.linkedin.com/in/rohit-patil-0bb950147/) · [Email](mailto:rohit.patil.rrp16@gmail.com)
 
